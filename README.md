@@ -1,3 +1,13 @@
+## 🚀 Son Yenilikler (v2.0.0)
+
+Mevcut sürümde yapılan en önemli güncellemeler:
+* 🌍 **7 Yeni Bölge Sistemi:** Haritaya göre otomatik değişen 7 farklı coğrafi hat entegre edildi.
+* 🔒 **Gelişmiş Lisans:** Bilgisayar kilidi (HWID) ve zaman hilesi korumaları eklendi.
+* ⏱️ **Arayüz Geliştirmeleri:** Yazı büyütme/küçültme butonları ve donmayan asenkron bulut bağlantısı sağlandı.
+* 📡 **Yerel Ağ Kontrolü:** Komutlar artık internete gerek kalmadan doğrudan yerel ağdan ampule iletiliyor.
+
+👉 Tüm geçmiş sürümlerin ve detaylı değişikliklerin tam listesi için **[CHANGELOG.md](CHANGELOG.md)** dosyamıza göz atabilirsiniz.
+
 # Simulator-World-Light
 ETS 2 Telemetry Smart Light Sync
 ╔═══════════════════════════════════════════════╗
